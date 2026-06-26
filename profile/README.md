@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://atomicstrata.ai">
-    <img src="./banner.png" alt="Atomic Strata. Configurable context layer for AI memory." width="100%" />
-  </a>
-</p>
-
 <h1 align="center">Atomic Strata</h1>
 
 <p align="center">
