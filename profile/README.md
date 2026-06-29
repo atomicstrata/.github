@@ -56,6 +56,6 @@ For commercial use, design partnerships, or anything sensitive, [email support](
 
 ## Stay close
 
-[Website](https://atomicstrata.ai) · [Docs](https://docs.atomicstrata.ai/) · [Blog](https://atomicstrata.ai/blog) · [Discord](https://discord.gg/eZRfYJFdp) · [X](https://x.com/atomicstrata)
+[Website](https://atomicstrata.ai) · [Docs](https://docs.atomicstrata.ai/) · [Blog](https://atomicstrata.ai/blog) · [Discord](https://discord.com/invite/k6ZqN2drc6) · [X](https://x.com/atomicstrata)
 
 <sub>Apache 2.0. Built in the United States.</sub>
